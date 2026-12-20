@@ -17,5 +17,6 @@
     "wrapper"
   ],
   "repository": "https://github.com/CRMWizAI/appnative-claude-plugin",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://appnative.io/privacy"
 }
