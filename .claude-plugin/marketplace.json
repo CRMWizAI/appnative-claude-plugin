@@ -1,0 +1,20 @@
+{
+  "name": "appnative",
+  "owner": {
+    "name": "Virtual Horizons LLC",
+    "url": "https://appnative.io"
+  },
+  "metadata": {
+    "description": "AppNative for Claude: turn web apps into native iOS and Android apps from chat."
+  },
+  "plugins": [
+    {
+      "name": "appnative",
+      "source": "./",
+      "description": "Turn any live web app (Base44 or any https site) into a native iOS and Android app from chat: wrap it, pick native features, build, send to TestFlight and get it ready for the App Store with AppNative.",
+      "version": "0.4.0",
+      "homepage": "https://appnative.io/claude",
+      "category": "development"
+    }
+  ]
+}
