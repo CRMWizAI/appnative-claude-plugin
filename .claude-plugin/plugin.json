@@ -1,0 +1,21 @@
+{
+  "name": "appnative",
+  "version": "0.4.0",
+  "description": "Turn any live web app (Base44 or any https site) into a native iOS and Android app from chat: wrap it, pick native features, build, send to TestFlight and get it ready for the App Store with AppNative.",
+  "author": {
+    "name": "Virtual Horizons LLC",
+    "url": "https://appnative.io"
+  },
+  "homepage": "https://appnative.io",
+  "keywords": [
+    "ios",
+    "android",
+    "app store",
+    "testflight",
+    "base44",
+    "web to app",
+    "wrapper"
+  ],
+  "repository": "https://github.com/CRMWizAI/appnative-claude-plugin",
+  "license": "MIT"
+}
