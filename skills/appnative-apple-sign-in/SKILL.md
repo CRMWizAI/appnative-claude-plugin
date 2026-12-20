@@ -22,12 +22,12 @@ Do the work yourself with the Base44 connector (read_file, write_file, edit_file
 3. `organization_id` gives the workspace id for the `X-Active-Workspace-Id` header.
 4. Find how the app signs in today: custom Login/Register pages calling `base44.auth.loginWithProvider('apple', …)` or a shared helper, or Base44's hosted login. Find the exact place the Apple button's click lands.
 
-## Install (copy the templates in references/templates.md, fill the placeholders)
+## Build it (follow references/implementation-spec.md)
 
-Read references/templates.md. Each section holds one file's full content and the path to write it to in the Base44 app.
+Read references/implementation-spec.md and the Base44 coding skills, then write the code yourself. The spec gives every field, step, error code and security rule; keep them exactly.
 
 1. Entities: `base44/entities/AppleNonce.jsonc`, `base44/entities/AppleIdentity.jsonc` (admin-only access; functions use the service role).
-2. Functions: `base44/functions/appleSignInNonce/entry.ts` and `base44/functions/appleSignInNative/entry.ts`. Replace `{{APP_ID}}`, `{{WORKSPACE_ID}}` and `{{BUNDLE_ID}}` (the AppNative bundle ID; several can be comma-separated).
+2. Functions: `base44/functions/appleSignInNonce/entry.ts` and `base44/functions/appleSignInNative/entry.ts`, with the app id, workspace id and the AppNative bundle ID filled in (several bundle IDs can be comma-separated).
 3. Client helper: `src/lib/nativeAppleSignIn.js`.
 4. Wire the Apple button: where the app starts Apple sign-in, add first: `if (provider === 'apple' && hasNativeAppleSignIn()) return nativeAppleSignIn();` Browsers keep their current flow untouched. Never fall back to the web Apple flow on iOS; show the server's `message` instead.
 5. Make the Login/Register error handlers ignore `err.code === 'canceled'` and `'in_progress'` (the user just closed Apple's sheet).
