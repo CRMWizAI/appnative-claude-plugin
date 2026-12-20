@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "appnative": {
+      "type": "http",
+      "url": "https://appnative.io/api/mcp"
+    }
+  }
+}
