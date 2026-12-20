@@ -18,5 +18,9 @@
   ],
   "repository": "https://github.com/CRMWizAI/appnative-claude-plugin",
   "license": "MIT",
-  "privacyPolicyUrl": "https://appnative.io/privacy"
+  "privacyPolicyUrl": "https://appnative.io/privacy",
+  "displayName": "AppNative",
+  "documentationUrl": "https://appnative.io/claude",
+  "supportUrl": "https://appnative.io/claude#support",
+  "termsOfServiceUrl": "https://appnative.io/terms"
 }
