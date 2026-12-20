@@ -22,7 +22,9 @@ Do the work yourself with the Base44 connector (read_file, write_file, edit_file
 3. `organization_id` gives the workspace id for the `X-Active-Workspace-Id` header.
 4. Find how the app signs in today: custom Login/Register pages calling `base44.auth.loginWithProvider('apple', …)` or a shared helper, or Base44's hosted login. Find the exact place the Apple button's click lands.
 
-## Install (copy the templates in references/templates, fill the placeholders)
+## Install (copy the templates in references/templates.md, fill the placeholders)
+
+Read references/templates.md. Each section holds one file's full content and the path to write it to in the Base44 app.
 
 1. Entities: `base44/entities/AppleNonce.jsonc`, `base44/entities/AppleIdentity.jsonc` (admin-only access; functions use the service role).
 2. Functions: `base44/functions/appleSignInNonce/entry.ts` and `base44/functions/appleSignInNative/entry.ts`. Replace `{{APP_ID}}`, `{{WORKSPACE_ID}}` and `{{BUNDLE_ID}}` (the AppNative bundle ID; several can be comma-separated).
